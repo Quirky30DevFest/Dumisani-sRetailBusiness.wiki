@@ -19,4 +19,5 @@ Navigation bar with a drop down sidebar menu which contains categories of all pr
 ## Task 5 Advertisements
 Advert banners below the navigation and before footer.
 
-## Task 6
+## Task 6 Testimonials
+Images of products with a short description.
