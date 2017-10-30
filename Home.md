@@ -21,3 +21,6 @@ Advert banners below the navigation and before footer.
 
 ## Task 6 Testimonials
 Images of products with a short description.
+
+## Task 7 Geolocation
+Map of the where to seller is located. 
