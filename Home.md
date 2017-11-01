@@ -35,10 +35,15 @@ If you have trouble running phpmyadmin locally after the installation it is most
 ## Database setup
 Once you have all the above installed you need to setup a database.
 To setup the database open a SQL window in PhpMyAdmin and run this sql:
+
 CREATE DATABASE my_products;
+
 CREATE USER green_grocer@localhost IDENTIFIED BY 'password';
+
 GRANT ALL PRIVILEGES ON my_products.* TO green_grocer@localhost;
+
 FLUSH PRIVILEGES;
+
 Once the database is created execute this SQL command in the database to create the merchandise table. Be sure to run this in the newly created my_products database.
 create table Merchandise (
         id int not null auto_increment,
