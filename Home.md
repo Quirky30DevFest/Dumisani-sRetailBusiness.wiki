@@ -3,10 +3,10 @@
 
 **Happy developing:-)**
 
-## Task 1 Webserver for chrome
+# Task 1 Webserver for chrome
 Setup webserver for chrome https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb?hl=en to host Dumisani-sRetailBusiness website.
 
-## Task 2 Landing Page (basic CRUDE example)
+# Task 2 Landing Page (basic CRUDE example)
 ### Landing page login/Register page
 This is an example that shows the basics of how to create CRUD screens with NodeJS using ExpressJS and MySQL. CRUD stands for Create, Read, Update and Delete - this is the bread and butter of web application development.
 You use CRUD to manage all the data in your web application. Once data is stored it can be retrieved, updated, deleted or whatever your demanding client wants.
@@ -16,7 +16,7 @@ To run this example locally you will need to have installed
 * NodeJS 
 * npm 
 * MySql 
-A MySQL client - I recommend PHPMyAdmin 
+* A MySQL client - I recommend PHPMyAdmin 
 You can use apt-get to install all of the above.
 ### Node JS
 Open a terminal window to check if you need to install node & npm, by trying to run these two commands.
@@ -44,23 +44,23 @@ create table Merchandise (
         id int not null auto_increment,
         description char(100),
         primary key(id)
-        
-);
-Once done check if the table was create successfully. You can do that by running this sql command in the my_products database
+        );
+
+Once done check if the table was create successfully. You can do that by running this sql command in the my_products database:
 select * from merchandise
 
-## Task 3 Home Page
+# Task 3 Home Page
 Navigation bar with a drop down sidebar menu which contains categories of all Merchandise.
 
-## Task 4 Topline menu
+# Task 4 Topline menu
 *  Topline menu should have a search bar 
 *  Call-to-action button with camera to upload Merchandise.
 
-## Task 5 Advertisements
+# Task 5 Advertisements
 Advert banners below the navigation and before footer.
 
-## Task 6 Testimonials
+# Task 6 Testimonials
 Images of the Merchandise with a short description.
 
-## Task 7 Geolocation
+# Task 7 Geolocation
 Map of the where to seller is located. 
