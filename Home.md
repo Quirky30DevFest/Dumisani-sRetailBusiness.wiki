@@ -36,11 +36,11 @@ If you have trouble running phpmyadmin locally after the installation it is most
 Once you have all the above installed you need to setup a database.
 To setup the database open a SQL window in PhpMyAdmin and run this sql:
 
-CREATE DATABASE my_products;
+CREATE DATABASE my_merchandise;
 
 CREATE USER green_grocer@localhost IDENTIFIED BY 'password';
 
-GRANT ALL PRIVILEGES ON my_products.* TO green_grocer@localhost;
+GRANT ALL PRIVILEGES ON my_merchandise.* TO green_grocer@localhost;
 
 FLUSH PRIVILEGES;
 
