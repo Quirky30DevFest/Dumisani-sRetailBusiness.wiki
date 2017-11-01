@@ -44,11 +44,16 @@ GRANT ALL PRIVILEGES ON my_products.* TO green_grocer@localhost;
 
 FLUSH PRIVILEGES;
 
-Once the database is created execute this SQL command in the database to create the merchandise table. Be sure to run this in the newly created my_products database.
+Once the database is created execute this SQL command in the database to create the merchandise table. Be sure to run this in the newly created my_merchandise database.
+
 create table Merchandise (
+
         id int not null auto_increment,
+
         description char(100),
+
         primary key(id)
+
         );
 
 Once done check if the table was create successfully. You can do that by running this sql command in the my_products database:
